@@ -1,0 +1,88 @@
+{
+	"name": "sticker",
+	"plugin-id": "Sprite",
+	"sid": 917503638400772,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 192424847382412
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 737606,
+						"collisionPoly": {
+							"points": [
+								0.193359375,
+								0,
+								0.806640625,
+								0,
+								0.87890625,
+								0.021696252465483234,
+								0.921875,
+								0.04930966469428008,
+								0.951171875,
+								0.07889546351084813,
+								0.986328125,
+								0.14003944773175542,
+								1,
+								0.1932938856015779,
+								1,
+								0.8067061143984221,
+								0.974609375,
+								0.8856015779092702,
+								0.908203125,
+								0.960552268244576,
+								0.806640625,
+								1,
+								0.12109375,
+								0.9783037475345168,
+								0.078125,
+								0.9506903353057199,
+								0.048828125,
+								0.9211045364891519,
+								0.017578125,
+								0.8717948717948718,
+								0,
+								0.8067061143984221,
+								0,
+								0.1932938856015779,
+								0.025390625,
+								0.11439842209072978,
+								0.078125,
+								0.04930966469428008
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 858988563877895,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

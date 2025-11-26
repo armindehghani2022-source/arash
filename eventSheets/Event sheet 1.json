@@ -1,0 +1,180 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "sticker2",
+					"sid": 342513185359596,
+					"parameters": {
+						"object": "sticker"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "sticker",
+					"sid": 987051858359665
+				}
+			],
+			"sid": 972588359979171
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-animation-frame",
+					"objectClass": "sticker",
+					"sid": 782424501644308,
+					"parameters": {
+						"comparison": 0,
+						"number": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 387489142783410,
+					"parameters": {
+						"seconds": "0.1",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "set-animation-frame",
+					"objectClass": "sticker",
+					"sid": 534691918901553,
+					"parameters": {
+						"frame-number": "1"
+					}
+				}
+			],
+			"sid": 946156451294679
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-animation-frame",
+					"objectClass": "sticker",
+					"sid": 935699497731997,
+					"parameters": {
+						"comparison": 0,
+						"number": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 851774237280370,
+					"parameters": {
+						"seconds": "0.1",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "set-animation-frame",
+					"objectClass": "sticker",
+					"sid": 987574171069080,
+					"parameters": {
+						"frame-number": "2"
+					}
+				}
+			],
+			"sid": 790044224808376
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-animation-frame",
+					"objectClass": "sticker",
+					"sid": 307224690354458,
+					"parameters": {
+						"comparison": 0,
+						"number": "2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "sticker",
+					"sid": 481028739067476
+				}
+			],
+			"sid": 131902489299149
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "sticker2",
+					"sid": 913188136265724,
+					"parameters": {
+						"object": "sticker5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "sticker5",
+					"sid": 342614324012828
+				}
+			],
+			"sid": 505301260595306
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "sticker2",
+					"sid": 447699522330120,
+					"parameters": {
+						"object": "sticker4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "sticker4",
+					"sid": 867350500659178
+				}
+			],
+			"sid": 158789821082338
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "sticker2",
+					"sid": 189805080182396,
+					"parameters": {
+						"object": "sticker6"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "sticker6",
+					"sid": 904664794801743
+				}
+			],
+			"sid": 754400232907554
+		}
+	],
+	"sid": 799677562591873
+}
